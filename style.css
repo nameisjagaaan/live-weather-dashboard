@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #172554, #312e81);
+  color: #fff;
+  padding: 35px 18px;
+}
+
+.app {
+  max-width: 950px;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.header h1 {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #b9c6e5;
+  font-size: 14px;
+}
+
+.header-icon {
+  font-size: 45px;
+}
+
+.search-box {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #475569;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #111827;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px #3b82f640;
+}
+
+.search-box button {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #38bdf8, #2563eb);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.search-box button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.status {
+  color: #cbd5e1;
+  text-align: center;
+  padding: 15px 5px;
+  font-size: 14px;
+}
+
+.current-card {
+  margin-top: 15px;
+  padding: 30px;
+  border: 1px solid #ffffff30;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #2563eb, #4338ca);
+  box-shadow: 0 15px 40px #00000030;
+}
+
+.location h2 {
+  font-size: 27px;
+  margin-bottom: 7px;
+}
+
+.location p {
+  color: #dbeafe;
+  font-size: 14px;
+}
+
+.current-weather {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 28px;
+}
+
+.weather-icon {
+  display: block;
+  font-size: 65px;
+}
+
+.current-weather p {
+  color: #dbeafe;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.temperature {
+  text-align: right;
+}
+
+.temperature h2 {
+  font-size: 55px;
+  font-weight: 800;
+}
+
+.section-title {
+  font-size: 21px;
+  margin: 32px 0 18px;
+}
+
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.forecast-card {
+  text-align: center;
+  padding: 20px 8px;
+  background: #ffffff15;
+  border: 1px solid #ffffff25;
+  border-radius: 18px;
+  backdrop-filter: blur(10px);
+}
+
+.forecast-card h3 {
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.forecast-card .icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.forecast-card p {
+  font-size: 12px;
+  color: #dbeafe;
+  margin: 5px 0;
+}
+
+.forecast-card strong {
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 45px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 25px 14px;
+  }
+
+  .header h1 {
+    font-size: 23px;
+  }
+
+  .header-icon {
+    font-size: 35px;
+  }
+
+  .current-card {
+    padding: 22px;
+  }
+
+  .temperature h2 {
+    font-size: 40px;
+  }
+
+  .forecast-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .forecast-card:last-child {
+    grid-column: span 2;
+  }
+
+  .search-box {
+    gap: 7px;
+  }
+
+  .search-box button {
+    padding: 13px;
+  }
+}
